@@ -23,6 +23,8 @@ Every episode comes with a script you can copy and run today. They all use a **f
 | EP03 | Turn PDF invoices into a spreadsheet | [`invoices.py`](https://gist.github.com/tectitsimple404/32f98d8c0ca3c007416d4880e1c89023) |
 | EP04 | Ask your PDFs anything and see the page the answer came from | [`askpdf.py`](https://gist.github.com/tectitsimple404/d57958e82d2bf5b553059e1fe5a6fc78) |
 | EP05 | Turn voice notes and meeting recordings into clean notes and to-dos | [`notes.py`](https://gist.github.com/tectitsimple404/2ad509e282d2585b789e2ffa4ff618d4) |
+| EP06 | Turn scanned PDFs and receipt photos into text with a free AI that can see | [`scan.py`](https://gist.github.com/tectitsimple404/0dd2a2d1c0dd83501e772bb886fe0db0) |
+| EP07 | Find any photo on your computer just by describing it | [`photos.py`](https://gist.github.com/tectitsimple404/d4ee1bef147faea36343f76bcb336fd2) |
 
 New episodes every Tuesday and Friday. Watch them on [YouTube](https://www.youtube.com/@techitsimple404).
 
