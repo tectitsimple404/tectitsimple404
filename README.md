@@ -25,6 +25,7 @@ Every episode comes with a script you can copy and run today. They all use a **f
 | EP05 | Turn voice notes and meeting recordings into clean notes and to-dos | [`notes.py`](https://gist.github.com/tectitsimple404/2ad509e282d2585b789e2ffa4ff618d4) |
 | EP06 | Turn scanned PDFs and receipt photos into text with a free AI that can see | [`scan.py`](https://gist.github.com/tectitsimple404/0dd2a2d1c0dd83501e772bb886fe0db0) |
 | EP07 | Find any photo on your computer just by describing it | [`photos.py`](https://gist.github.com/tectitsimple404/d4ee1bef147faea36343f76bcb336fd2) |
+| EP08 | Give messy files real names (photos, screenshots, PDFs, Word files) with a free AI | [`rename.py`](https://gist.github.com/tectitsimple404/157c72de48cdd8d33d2a7ea1ec2799b1) |
 
 New episodes every Tuesday and Friday. Watch them on [YouTube](https://www.youtube.com/@techitsimple404).
 
