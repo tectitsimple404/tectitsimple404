@@ -28,6 +28,7 @@ Every episode comes with a script you can copy and run today. They all use a **f
 | New Year special | Turn your New Year's resolutions into a real plan in your calendar | [`resolutions.py`](https://gist.github.com/tectitsimple404/ade06ae3e4cee8799763bd97dfaf913e) |
 | EP08 | Give messy files real names (photos, screenshots, PDFs, Word files) with a free AI | [`rename.py`](https://gist.github.com/tectitsimple404/157c72de48cdd8d33d2a7ea1ec2799b1) |
 | EP09 | Where did my money go? A free AI reads your bank statements and finds your subscriptions | [`money.py`](https://gist.github.com/tectitsimple404/f025582e7754f0a52e3e4f4cfaad586b) |
+| EP10 | Find every newsletter you never read and unsubscribe with a free AI (read-only) | [`unsubscribe.py`](https://gist.github.com/tectitsimple404/3dc8f9ea54023d4e08f54f1d1e2a8a14) |
 
 New episodes every Tuesday and Friday. Watch them on [YouTube](https://www.youtube.com/@techitsimple404).
 
