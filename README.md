@@ -27,6 +27,7 @@ Every episode comes with a script you can copy and run today. They all use a **f
 | EP07 | Find any photo on your computer just by describing it | [`photos.py`](https://gist.github.com/tectitsimple404/d4ee1bef147faea36343f76bcb336fd2) |
 | New Year special | Turn your New Year's resolutions into a real plan in your calendar | [`resolutions.py`](https://gist.github.com/tectitsimple404/ade06ae3e4cee8799763bd97dfaf913e) |
 | EP08 | Give messy files real names (photos, screenshots, PDFs, Word files) with a free AI | [`rename.py`](https://gist.github.com/tectitsimple404/157c72de48cdd8d33d2a7ea1ec2799b1) |
+| EP09 | Where did my money go? A free AI reads your bank statements and finds your subscriptions | [`money.py`](https://gist.github.com/tectitsimple404/f025582e7754f0a52e3e4f4cfaad586b) |
 
 New episodes every Tuesday and Friday. Watch them on [YouTube](https://www.youtube.com/@techitsimple404).
 
